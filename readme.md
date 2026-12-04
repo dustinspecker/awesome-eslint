@@ -156,6 +156,7 @@ If you want to contribute, please read the [contribution guidelines](contributin
 - Flow
   - [Flow](https://github.com/gajus/eslint-plugin-flowtype) - Flow type linting rules.
   - [Flow Errors](https://github.com/amilajack/eslint-plugin-flowtype-errors) - Run Flow as an ESLint plugin.
+- [Greasemonkey](https://codeberg.org/adamlui/eslint-plugin-greasemonkey/#readme) - ESLint rules for Greasemonkey userscripts.
 - [HTML](https://github.com/yeonjuan/html-eslint) - ESLint plugin for HTML.
 - JSON
   - [JSON](https://github.com/azeemba/eslint-plugin-json) - Lint your JSON files.
