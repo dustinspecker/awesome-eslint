@@ -152,6 +152,7 @@ If you want to contribute, please read the [contribution guidelines](contributin
 ### Languages and Environments
 
 - [Babel](https://github.com/babel/babel/tree/main/eslint/babel-eslint-plugin) - Adds replacements for built-in rules to include Babel features.
+- [Chrome Extensions](https://codeberg.org/adamlui/eslint-plugin-chrome-extensions/#readme) - ESLint rules for Chrome extensions.
 - [eslint-plugin-eslint-plugin](https://github.com/not-an-aardvark/eslint-plugin-eslint-plugin) - An ESLint plugin for linting ESLint plugins.
 - Flow
   - [Flow](https://github.com/gajus/eslint-plugin-flowtype) - Flow type linting rules.
