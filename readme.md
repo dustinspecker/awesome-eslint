@@ -170,6 +170,7 @@ If you want to contribute, please read the [contribution guidelines](contributin
 - [TypeScript](https://typescript-eslint.io) - Linting rules for TypeScript.
   - [eslint-plugin-erasable-syntax-only](https://github.com/JoshuaKGoldberg/eslint-plugin-erasable-syntax-only) - Granularly enforces TypeScript's erasableSyntaxOnly flag.
   - [eslint-plugin-expect-type](https://github.com/JoshuaKGoldberg/eslint-plugin-expect-type) - Provides Twoslash, $ExpectError, and $ExpectType type assertions.
+- [Woodpecker](https://codeberg.org/adamlui/eslint-plugin-woodpecker/#readme) - ESLint rules for [Woodpecker CI](https://woodpecker-ci.org) files. Includes 400+ [ShellCheck](https://www.shellcheck.net/wiki/) rules (in `strict` config).
 - [YAML](https://github.com/ota-meshi/eslint-plugin-yml) - ESLint plugin for YAML.
 
 ### Libraries
