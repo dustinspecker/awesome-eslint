@@ -177,6 +177,7 @@ If you want to contribute, please read the [contribution guidelines](contributin
 - GraphQL
   - [dotansimha/graphql-eslint](https://github.com/dotansimha/graphql-eslint) - Validates, prettifies and checks your GraphQL operations and GraphQL schema for best-practices.
   - [apollostack/eslint-plugin-graphql](https://github.com/apollostack/eslint-plugin-graphql) - Check your GraphQL query strings against a schema.
+  - [stavares843/eslint-plugin-apollo-errors](https://github.com/stavares843/eslint-plugin-apollo-errors) - Flags Apollo Client calls with `errorPolicy: 'all'` whose GraphQL errors the code never reads.
 - [TypeGraphQL](https://github.com/borremosch/eslint-plugin-type-graphql) - Linting rules for TypeGraphQL, targeted at finding common mistakes.
 - [jQuery](https://github.com/wikimedia/eslint-plugin-no-jquery) - Linting rules for jQuery, including versioned configs for deprecated features.
 - [JSDoc](https://github.com/gajus/eslint-plugin-jsdoc) - Linting rules for JSDoc comments (including the JavaScript within `@example`).
