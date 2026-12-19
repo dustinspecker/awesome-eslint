@@ -151,6 +151,8 @@ If you want to contribute, please read the [contribution guidelines](contributin
 
 ### Languages and Environments
 
+- [CSS](https://github.com/eslint/css) - Official ESLint plugin for linting CSS.
+
 - [Babel](https://github.com/babel/babel/tree/main/eslint/babel-eslint-plugin) - Adds replacements for built-in rules to include Babel features.
 - [eslint-plugin-eslint-plugin](https://github.com/not-an-aardvark/eslint-plugin-eslint-plugin) - An ESLint plugin for linting ESLint plugins.
 - Flow
