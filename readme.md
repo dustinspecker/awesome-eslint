@@ -298,6 +298,7 @@ If you want to contribute, please read the [contribution guidelines](contributin
 - Mocha
   - [Enforcing practices](https://github.com/lo1tuma/eslint-plugin-mocha) - Linting rules for Mocha.
   - [Enforcing manageability](https://github.com/onechiporenko/eslint-plugin-mocha-cleanup/)
+- [No Fake Tests](https://github.com/lojekoscar-web/eslint-plugin-no-fake-tests) - Catches tests that cannot fail, such as assertions that never run and tests that never use project code.
 - [Playwright](https://github.com/playwright-community/eslint-plugin-playwright) - Linting rules for Playwright.
 - [QUnit](https://github.com/platinumazure/eslint-plugin-qunit) - Linting rules for QUnit.
 - [TestCafe-Community](https://github.com/testcafe-community/eslint-plugin-testcafe-community) - TestCafe linting rules with env globals (fork from [TestCafe globals](https://github.com/miherlosev/eslint-plugin-testcafe)).
