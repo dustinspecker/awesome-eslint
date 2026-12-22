@@ -263,6 +263,7 @@ If you want to contribute, please read the [contribution guidelines](contributin
 
 ### Style
 
+- [Blank Lines](https://github.com/tomillie/eslint-plugin-blank-lines) - Configurable blank-line spacing rule with presets; includes an [interactive visualizer](https://tomillie.github.io/eslint-plugin-blank-lines/) to preview and configure styles.
 - [ESLint Stylistic](https://eslint.style/) - [Formatting and stylistic ESLint core rules moved to this project and are maintained by the community.](https://eslint.org/blog/2023/10/deprecating-formatting-rules/)
 - [const case](https://www.npmjs.com/package/eslint-plugin-const-case) - Enforce capitalization of constant primitive literals.
 - [editorconfig](https://github.com/platinumazure/eslint-plugin-editorconfig) - Derive rules from [`.editorconfig`](https://editorconfig.org/).
