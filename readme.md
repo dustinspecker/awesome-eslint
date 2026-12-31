@@ -315,6 +315,7 @@ If you want to contribute, please read the [contribution guidelines](contributin
 <!-- ignore is to keep "github" lower-case -->
 <!--lint ignore awesome-spell-check-->
 
+- [eslint-sarif-next](https://github.com/vovanmix-oss/eslint-sarif-next) - Zero-eslint-dep ESLint v9 & v10 flat-config SARIF 2.1.0 formatter, streaming monorepo writer, and GitHub Action.
 - [html](https://github.com/shuoshubao/eslint-formatter-html) - A enhanced ESLint formatter.
 - [badger](https://github.com/brettz9/eslint-formatter-badger) - Make SVG-based badges summarizing ESLint results (e.g., for use on a README).
 - [git-log](https://github.com/JamieMason/eslint-formatter-git-log) - ESLint Formatter featuring Git Author, Date, and Hash.
