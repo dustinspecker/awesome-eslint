@@ -102,6 +102,7 @@ If you want to contribute, please read the [contribution guidelines](contributin
 - [es-x](https://github.com/eslint-community/eslint-plugin-es-x) - Disable specific ECMAScript language versions or individual features. Properly maintained fork of no longer maintained `eslint-plugin-es`.
 - [es5](https://github.com/nkt/eslint-plugin-es5) - ESLint plugin for ES5 users (forbid ES2015+ usage).
 - [ie11](https://github.com/Volox/eslint-plugin-ie11) - Detect unsupported ES6 features in IE11.
+- [winproof](https://github.com/yehonatanshalit/winproof) - Find Node.js code that breaks on Windows, such as `spawn("npm")` without a shell and main-module checks that are never true there.
 
 ### CSS in JS
 
